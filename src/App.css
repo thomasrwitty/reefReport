@@ -1,0 +1,121 @@
+html,
+body {
+  font-family: 'Inter', 'Work Sans';
+  height: 100%;
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: 0.2px;
+}
+
+.small {
+  font-size: 0.95rem;
+}
+
+a {
+  text-underline-offset: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid rgba(103, 232, 249, 0);
+  outline-offset: 2px;
+}
+
+.hero-gradient {
+  background: linear-gradient(180deg, rgba(110, 231, 255, 0.06), rgba(124, 242, 155, 0.05));
+}
+
+.hero-figure img {
+  filter: saturate(1.05) contrast(1.02);
+}
+
+.card {
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.card-img-top {
+  max-height: 180px;
+  object-fit: cover;
+}
+
+.table {
+  border: 1px solid white;
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+  border-color: white;
+}
+.table thead th {
+  white-space: nowrap;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.form-text {
+  color: #9fb0c3;
+}
+
+.form-control,
+.form-select {
+  background-clip: padding-box;
+}
+
+.form-control::placeholder {
+  opacity: 0.75;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+.explore-card {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-3px);
+}
+
+.explore-content {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.7));
+    border-radius: 1rem;
+}
+
+@media (max-width: 767px) {
+}
+
+@media (min-width: 1200px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+}
